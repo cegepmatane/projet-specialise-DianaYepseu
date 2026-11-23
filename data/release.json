@@ -1,5 +1,1 @@
-{
-  "message": "Moved Permanently",
-  "url": "https://api.github.com/repositories/10270250/releases/latest",
-  "documentation_url": "https://docs.github.com/rest/guides/best-practices-for-using-the-rest-api#follow-redirects"
-}
+{"message":"API rate limit exceeded for 3.42.157.23. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)","documentation_url":"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting"}
