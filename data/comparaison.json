@@ -1,6 +1,6 @@
 [
 {"nom":"null","repo":"facebook/react","stars":null,"forks":null,"issues":null},
-{"nom":"core","repo":"vuejs/core","stars":55308,"forks":9312,"issues":965},
-{"nom":"svelte","repo":"sveltejs/svelte","stars":90326,"forks":6033,"issues":1005},
-{"nom":"angular","repo":"angular/angular","stars":101794,"forks":28057,"issues":995}
+{"nom":"core","repo":"vuejs/core","stars":55157,"forks":9330,"issues":961},
+{"nom":"svelte","repo":"sveltejs/svelte","stars":90230,"forks":5848,"issues":1029},
+{"nom":"angular","repo":"angular/angular","stars":101553,"forks":27899,"issues":1004}
 ]
